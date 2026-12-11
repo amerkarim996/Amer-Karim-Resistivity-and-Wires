@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-resistivity",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Resistivity and wires: resistance from length and area, the wire a resistance needs, and identifying a metal from a lab measurement, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
